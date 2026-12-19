@@ -12,7 +12,8 @@
 
     nixPatch = {
       # url = "github:NicoElbers/nixPatch-nvim";
-      url = "git+https://codeberg.org/NicoElbers/nixPatch-nvim.git";
+      # url = "git+https://codeberg.org/NicoElbers/nixPatch-nvim.git";
+      url = "git+https://codeberg.org/saharshbhansali/nixPatch-nvim.git";
       inputs.nixpkgs.follows = "nixpkgs";
 
       # We do this so that we ensure neovim nightly actually updates
